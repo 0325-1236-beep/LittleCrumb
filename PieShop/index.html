@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#fff9f5">
+        <title>
+            Little Crumb Pie Co.
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+            rel="stylesheet"
+        >
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="app-shell">
+            <aside class="sidebar">
+                <a class="brand" href="#menu" aria-label="Little Crumb home">
+                    <span class="brand-mark">
+                        <svg viewBox="0 0 48 48" aria-hidden="true">
+                            <path d="M8 25c2-9 8-15 16-15s14 6 16 15H8Z" fill="#d88d86"/>
+                            <path d="M7 25h34l-4 5H11l-4-5Z" fill="#b96f69"/>
+                            <path d="M11 33h26l-3 5H14l-3-5Z" fill="#e9b9a8"/>
+                            <path d="M17 20c2-3 4-3 6 0m4 0c2-3 4-3 6 0" fill="none" stroke="#fff7ed" stroke-linecap="round" stroke-width="2"/>
+                            <path d="M25 8c0-3 3-4 5-3-1 3-2 4-5 3Z" fill="#89a187"/>
+                        </svg>
+                    </span>
+                    <span class="brand-name">
+                        little crumb
+                        <small>
+                            PIE COMPANY
+                        </small>
+                    </span>
+                </a>
+                <div class="side-label">
+                    YOUR LITTLE CORNER
+                </div>
+                <nav class="nav-list" aria-label="Main navigation">
+                    <button class="nav-link active" data-page="menu">
+                        <span>
+                            ⌂
+                        </span>
+                        Menu
+                    </button>
+                    <button class="nav-link" data-page="checkout">
+                        <span>
+                            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3.5 8h17l-1.7 11H5.2L3.5 8Z"/>
+                                <path d="m8 8 4-5 4 5M8.5 11v5m7-5v5"/>
+                            </svg>
+                        </span>
+                        Your basket
+                        <b class="nav-count" id="nav-count">
+                            0
+                        </b>
+                    </button>
+                    <button class="nav-link" data-page="receipt">
+                        <span>
+                            ▤
+                        </span>
+                        My receipts
+                    </button>
+                    <button class="nav-link" data-page="account">
+                        <span>
+                            ☺
+                        </span>
+                        My account
+                    </button>
+                    <button class="nav-link" data-page="about">
+                        <span>
+                            ♡
+                        </span>
+                        About our shop
+                    </button>
+                </nav>
+                <div class="sidebar-bottom">
+                    <div class="note-card">
+                        <span>
+                            ✿
+                        </span>
+                        <p>
+                            A little slice of
+                            <br>
+                            <strong>
+                                happy, every day.
+                            </strong>
+                        </p>
+                    </div>
+                    <button class="help-link" id="help-btn" aria-label="Need a hand? Contact the shop">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 17v-1c0-2.2 3.5-2.3 3.5-5.3a3.5 3.5 0 1 0-6.8 1"/>
+                            <path d="M12 21h.01M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/>
+                        </svg>
+                        <span>
+                            Need a hand?
+                        </span>
+                    </button>
+                    <div class="sidebar-footer">
+                        MADE WITH BUTTER & LOVE
+                        <span>
+                            ♥
+                        </span>
+                    </div>
+                </div>
+            </aside>
+            <main class="main-area">
+                <header class="topbar">
+                    <div class="mobile-brand">
+                        <span class="mobile-logo">
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <path d="M8 25c2-9 8-15 16-15s14 6 16 15H8Z" fill="#d88d86"/>
+                                <path d="M7 25h34l-4 5H11l-4-5Z" fill="#b96f69"/>
+                                <path d="M11 33h26l-3 5H14l-3-5Z" fill="#e9b9a8"/>
+                            </svg>
+                        </span>
+                        little crumb
+                    </div>
+                    <div class="crumbs">
+                        <span>
+                            Home
+                        </span>
+                        <i>
+                            /
+                        </i>
+                        <strong id="breadcrumb">
+                            Our menu
+                        </strong>
+                    </div>
+                    <button class="profile-pill" id="profile-pill">
+                        <span class="avatar-mini">
+                            M
+                        </span>
+                        <span id="top-name">
+                            Mia's account
+                        </span>
+                        <span>
+                            ⌄
+                        </span>
+                    </button>
+                </header>
+                <section class="page active" id="page-menu">
+                    <div class="hero">
+                        <div class="hero-copy">
+                            <span class="eyebrow">
+                                BAKED FRESH, JUST FOR YOU
+                                <span>
+                                    ✦
+                                </span>
+                            </span>
+                            <h1>
+                                A little pie
+                                <br>
+                                goes a
+                                <em>
+                                    long way.
+                                </em>
+                            </h1>
+                            <p>
+                                Handmade with love, filled with the good stuff.
+                                <br>
+                                Find your new favorite little treat.
+                            </p>
+                            <button class="button button-dark" id="browse-btn">
+                                Find your slice
+                                <span>
+                                    →
+                                </span>
+                            </button>
+                        </div>
+                        <div class="hero-art" aria-label="Illustration of a berry pie">
+                            <div class="sun">
+                            </div>
+                            <div class="flower flower-one">
+                                ✿
+                            </div>
+                            <div class="flower flower-two">
+                                ✿
+                            </div>
+                            <div class="pie-plate">
+                                <div class="pie-top">
+                                    <span>
+                                        〰
+                                    </span>
+                                    <span>
+                                        〰
+                                    </span>
+                                    <span>
+                                        〰
+                                    </span>
+                                    <span>
+                                        〰
+                                    </span>
+                                    <span>
+                                        〰
+                                    </span>
+                                    <i>
+                                        ♥
+                                    </i>
+                                </div>
+                            </div>
+                            <div class="hero-tag">
+                                baked with
+                                <br>
+                                <b>
+                                    a little love
+                                </b>
+                                ♡
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">
+                                THE GOOD STUFF
+                            </span>
+                            <h2>
+                                Pick your happy
+                            </h2>
+                        </div>
+                        <span class="menu-count">
+                            9 little favorites
+                        </span>
+                    </div>
+                    <div class="category-row" id="category-row">
+                        <button class="category active" data-category="All">
+                            All the pies
+                            <span>
+                                ✦
+                            </span>
+                        </button>
+                        <button class="category" data-category="Fruit">
+                            Fruity
+                        </button>
+                        <button class="category" data-category="Cream">
+                            Creamy
+                        </button>
+                        <button class="category" data-category="Savory">
+                            Savory
+                        </button>
+                    </div>
+                    <div class="product-grid" id="product-grid">
+                    </div>
+                    <div class="made-note">
+                        <span>
+                            ✿
+                        </span>
+                        Every pie is made fresh in our little kitchen
+                        <span>
+                            ✿
+                        </span>
+                    </div>
+                </section>
+                <section class="page" id="page-checkout">
+                    <div class="page-intro">
+                        <span class="eyebrow">
+                            ALMOST THE BEST PART
+                        </span>
+                        <h1>
+                            Your little basket
+                        </h1>
+                        <p>
+                            A few good things, all in one place.
+                        </p>
+                    </div>
+                    <div class="checkout-layout">
+                        <div class="basket-panel">
+                            <div class="panel-title">
+                                <h2>
+                                    In your basket
+                                </h2>
+                                <span id="basket-items-label">
+                                    0 items
+                                </span>
+                            </div>
+                            <div id="basket-list">
+                            </div>
+                            <button class="text-link" id="back-menu">
+                                ← &nbsp; Back to the pies
+                            </button>
+                        </div>
+                        <div class="summary-panel">
+                            <span class="eyebrow">
+                                THE SWEET TOTAL
+                            </span>
+                            <h2>
+                                Order summary
+                            </h2>
+                            <div class="summary-line">
+                                <span>
+                                    Subtotal
+                                </span>
+                                <span id="subtotal">
+                                    ₱0.00
+                                </span>
+                            </div>
+                            <div class="summary-line">
+                                <span>
+                                    Little delivery fee
+                                </span>
+                                <span>
+                                    ₱45.00
+                                </span>
+                            </div>
+                            <div class="summary-line total">
+                                <span>
+                                    Total
+                                </span>
+                                <strong id="total">
+                                    ₱45.00
+                                </strong>
+                            </div>
+                            <div class="checkout-form">
+                                <label for="delivery-address">
+                                    Delivery address
+                                </label>
+                                <input id="delivery-address" type="text" placeholder="Street, barangay, city">
+                                <div class="cash-note">
+                                    <svg class="cash-heart" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/>
+                                    </svg>
+                                    <span>
+                                        <b>
+                                            Cash on delivery
+                                        </b>
+                                        <small>
+                                            Pay your friendly pie courier when it arrives.
+                                        </small>
+                                    </span>
+                                </div>
+                                <button class="button button-dark full" id="place-order">
+                                    Place my order
+                                    <span>
+                                        ♡
+                                    </span>
+                                </button>
+                                <p class="form-hint">
+                                    Cash only, paid when your order arrives.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="page" id="page-receipt">
+                    <div class="page-intro">
+                        <span class="eyebrow">
+                            A LITTLE THANK YOU
+                        </span>
+                        <h1>
+                            Your receipts
+                        </h1>
+                        <p>
+                            All the lovely pies you’ve ordered, in one place.
+                        </p>
+                    </div>
+                    <div id="receipt-list" class="receipt-list">
+                    </div>
+                </section>
+                <section class="page" id="page-account">
+                    <div class="page-intro">
+                        <span class="eyebrow">
+                            YOUR LITTLE CORNER
+                        </span>
+                        <h1>
+                            My account
+                        </h1>
+                        <p>
+                            Keep your details close and your pie days closer.
+                        </p>
+                    </div>
+                    <div class="account-layout">
+                        <div class="account-card">
+                            <div class="account-avatar" id="account-avatar">
+                                M
+                            </div>
+                            <h2 id="account-name-heading">
+                                Mia Santos
+                            </h2>
+                            <p class="muted" id="account-email-heading">
+                                mia@example.com
+                            </p>
+                            <span class="member-tag">
+                                ✿ PIE LOVER
+                            </span>
+                            <div class="account-divider">
+                            </div>
+                            <div class="account-stat">
+                                <span>
+                                    Orders placed
+                                </span>
+                                <b id="order-count">
+                                    0
+                                </b>
+                            </div>
+                        </div>
+                        <div class="details-card">
+                            <div class="panel-title">
+                                <div>
+                                    <span class="eyebrow">
+                                        THE IMPORTANT BITS
+                                    </span>
+                                    <h2>
+                                        Your details
+                                    </h2>
+                                </div>
+                                <button id="edit-account" class="edit-button">
+                                    Edit details
+                                </button>
+                            </div>
+                            <div id="account-view">
+                                <div class="detail-row">
+                                    <span>
+                                        Full name
+                                    </span>
+                                    <b id="detail-name">
+                                        Mia Santos
+                                    </b>
+                                </div>
+                                <div class="detail-row">
+                                    <span>
+                                        Email address
+                                    </span>
+                                    <b id="detail-email">
+                                        mia@example.com
+                                    </b>
+                                </div>
+                                <div class="detail-row">
+                                    <span>
+                                        Delivery address
+                                    </span>
+                                    <b id="detail-address">
+                                        Add your address at checkout
+                                    </b>
+                                </div>
+                            </div>
+                            <form class="account-edit hidden" id="account-edit">
+                                <label>
+                                    Full name
+                                    <input name="name" required>
+                                </label>
+                                <label>
+                                    Email address
+                                    <input name="email" type="email" required>
+                                </label>
+                                <label>
+                                    Delivery address
+                                    <input name="address" placeholder="Street, barangay, city">
+                                </label>
+                                <div class="password-change">
+                                    <span class="eyebrow">
+                                        CHANGE PASSWORD
+                                    </span>
+                                    <label>
+                                        Current password
+                                        <input
+                                            name="currentPassword"
+                                            type="password"
+                                            autocomplete="current-password"
+                                            placeholder="Leave blank to keep it"
+                                        >
+                                    </label>
+                                    <label>
+                                        New password
+                                        <input
+                                            name="newPassword"
+                                            type="password"
+                                            autocomplete="new-password"
+                                            minlength="6"
+                                            placeholder="At least 6 characters"
+                                        >
+                                    </label>
+                                    <label>
+                                        Confirm new password
+                                        <input name="confirmPassword" type="password" autocomplete="new-password" minlength="6">
+                                    </label>
+                                </div>
+                                <button class="button button-dark" type="submit">
+                                    Save my details ♡
+                                </button>
+                                <small class="form-hint">
+                                    This demo saves details on this device. Don’t use a real password.
+                                </small>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="account-actions">
+                        <button class="text-link" id="signout">
+                            Sign out of this demo account ↗
+                        </button>
+                        <span>
+                            Your details stay on this device.
+                        </span>
+                    </div>
+                </section>
+                <section class="page" id="page-about">
+                    <div class="page-intro">
+                        <span class="eyebrow">
+                            ABOUT LITTLE CRUMB PIE COMPANY
+                        </span>
+                        <h1>
+                            About us
+                        </h1>
+                        <p>
+                            A neighborhood pie shop serving fresh, feel-good favorites.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-mark">
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <path d="M8 25c2-9 8-15 16-15s14 6 16 15H8Z" fill="#d88d86"/>
+                                <path d="M7 25h34l-4 5H11l-4-5Z" fill="#b96f69"/>
+                                <path d="M11 33h26l-3 5H14l-3-5Z" fill="#e9b9a8"/>
+                                <path d="M17 20c2-3 4-3 6 0m4 0c2-3 4-3 6 0" fill="none" stroke="#fff7ed" stroke-linecap="round" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="about-copy">
+                            <span class="eyebrow">
+                                OUR STORY
+                            </span>
+                            <h2>
+                                Good pies, made with care.
+                            </h2>
+                            <p>
+                                Little Crumb is a small pie shop built around a simple idea: a good pie can bring people together.
+                                We make sweet and savory favorites with comforting flavors, flaky pastry, and care in every batch.
+                            </p>
+                            <p>
+                                Whether you’re celebrating, sharing dessert, or treating yourself to an afternoon pick-me-up,
+                                we’re happy to make your day a little sweeter.
+                            </p>
+                            <button class="button button-dark" data-about-menu>
+                                Explore our menu
+                                <span>
+                                    →
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="about-section">
+                        <div class="about-section-heading">
+                            <span class="eyebrow">
+                                WHAT WE OFFER
+                            </span>
+                            <h2>
+                                Something for every pie mood
+                            </h2>
+                            <p>
+                                Choose from fruity, creamy, and savory pies, baked fresh for a lovely little break.
+                            </p>
+                        </div>
+                        <div class="about-values">
+                            <article>
+                                <span>
+                                    ♡
+                                </span>
+                                <h3>
+                                    Fruit pies
+                                </h3>
+                                <p>
+                                    Bright, juicy fillings with a golden, buttery crust.
+                                </p>
+                            </article>
+                            <article>
+                                <span>
+                                    ✿
+                                </span>
+                                <h3>
+                                    Cream pies
+                                </h3>
+                                <p>
+                                    Smooth, comforting flavors finished with a little sweetness.
+                                </p>
+                            </article>
+                            <article>
+                                <span>
+                                    ☼
+                                </span>
+                                <h3>
+                                    Savory pies
+                                </h3>
+                                <p>
+                                    Cozy, satisfying bites for when you want something hearty.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="about-contact" id="contact-shop">
+                        <div class="contact-heading">
+                            <span class="eyebrow">
+                                WE’RE HERE TO HELP
+                            </span>
+                            <h2>
+                                Contact the shop
+                            </h2>
+                            <p>
+                                Questions about a pie or your order? Get in touch or find us on social media.
+                            </p>
+                        </div>
+                        <div class="contact-grid">
+                            <div class="contact-item">
+                                <span class="contact-icon">
+                                    ✉
+                                </span>
+                                <div>
+                                    <small>
+                                        EMAIL
+                                    </small>
+                                    <b>
+                                        hello@littlecrumb.example
+                                    </b>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">
+                                    ⌕
+                                </span>
+                                <div>
+                                    <small>
+                                        PHONE
+                                    </small>
+                                    <b>
+                                        +63 9XX XXX XXXX
+                                    </b>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">
+                                    ♡
+                                </span>
+                                <div>
+                                    <small>
+                                        FOLLOW ALONG
+                                    </small>
+                                    <div class="social-links">
+                                        <span>
+                                            Instagram: @yourhandle
+                                        </span>
+                                        <span>
+                                            Facebook: Little Crumb Pie Co.
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <small class="contact-placeholder-note">
+                            Sample contact details — replace these with the pie shop’s real information.
+                        </small>
+                    </div>
+                </section>
+                <footer class="main-footer">
+                    A SWEET LITTLE PIE SHOP
+                    <span>
+                        ♥
+                    </span>
+                    EST. WITH LOVE
+                </footer>
+            </main>
+        </div>
+        <div class="toast" id="toast" role="status">
+        </div>
+        <div class="modal-backdrop hidden" id="login-modal">
+            <div class="login-card">
+                <button class="modal-close" id="close-login" aria-label="Close">
+                    ×
+                </button>
+                <span class="login-pie">
+                    <svg viewBox="0 0 48 48" aria-hidden="true">
+                        <path d="M8 25c2-9 8-15 16-15s14 6 16 15H8Z" fill="#d88d86"/>
+                        <path d="M7 25h34l-4 5H11l-4-5Z" fill="#b96f69"/>
+                        <path d="M11 33h26l-3 5H14l-3-5Z" fill="#e9b9a8"/>
+                        <path d="M17 20c2-3 4-3 6 0m4 0c2-3 4-3 6 0" fill="none" stroke="#fff7ed" stroke-linecap="round" stroke-width="2"/>
+                        <path d="M25 8c0-3 3-4 5-3-1 3-2 4-5 3Z" fill="#89a187"/>
+                    </svg>
+                </span>
+                <span class="eyebrow">
+                    WELCOME, PIE LOVER
+                </span>
+                <h2 id="auth-heading">
+                    Come on in.
+                </h2>
+                <p id="auth-description">
+                    Log in to pick up where you left off.
+                </p>
+                <div class="auth-switch" id="auth-switch">
+                    <span class="auth-slider">
+                    </span>
+                    <button class="selected" type="button" data-auth-mode="signin">
+                        Log in
+                    </button>
+                    <button type="button" data-auth-mode="signup">
+                        Sign up
+                    </button>
+                </div>
+                <form id="login-form">
+                    <label id="login-name-field">
+                        Your name
+                        <input id="login-name" placeholder="e.g. Mia Santos">
+                    </label>
+                    <label>
+                        Email address
+                        <input id="login-email" type="email" required placeholder="you@example.com">
+                    </label>
+                    <label>
+                        Password
+                        <input id="login-password" type="password" minlength="6" required placeholder="At least 6 characters">
+                    </label>
+                    <button class="button button-dark full" id="auth-submit">
+                        Log in ♡
+                    </button>
+                </form>
+                <small>
+                    Demo account only. Don’t use a real password.
+                </small>
+            </div>
+        </div>
+        <div class="modal-backdrop hidden" id="product-modal">
+            <div class="product-modal-card">
+                <button class="modal-close" id="close-product" aria-label="Close">
+                    ×
+                </button>
+                <img id="modal-product-image" alt="">
+                <span class="eyebrow" id="modal-product-badge">
+                </span>
+                <h2 id="modal-product-name">
+                </h2>
+                <p id="modal-product-description">
+                </p>
+                <div class="product-modal-bottom">
+                    <strong id="modal-product-price">
+                    </strong>
+                    <button class="button button-dark" id="modal-buy">
+                        Add to basket
+                        <span>
+                            ♡
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <script src="app.js">
+        </script>
+    </body>
+</html>
